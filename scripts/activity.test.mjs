@@ -8,6 +8,7 @@ test('weekday totals, longest streak, latest tied maximum across New Year', () =
     total: 10, active: 3, peak: 4, record: '2024-01-03', asOf: '2024-01-03', longest: 2, counts: [4, 0, 4, 0, 0, 0, 2]
   })
   assert.match(summaryText(sample), /单日最高.*2024-01-03/)
+  assert.match(summaryText(sample), /<details>[\s\S]*weekday-activity\.svg[\s\S]*<\/details>/)
   assert.match(chart(sample), /周一 4 次/)
   assert.throws(() => summarize([['2024-01-01', 1], ['2024-01-03', 1]]), /Gap/)
 })
@@ -29,5 +30,5 @@ test('calendar cells are matched by ID, with no silent partial updates', () => {
 test('an inactive calendar renders zero bars without a false record', () => {
   const sample = summarize([['2026-05-04', 0]])
   assert.doesNotMatch(chart(sample), /NaN|Infinity/)
-  assert.doesNotMatch(summaryText(sample), /最高纪录/)
+  assert.doesNotMatch(summaryText(sample), /单日最高/)
 })

@@ -12,9 +12,9 @@
 
 > 武汉的夏天，借我一天「无下限」吧。
 
-<br clear="both">
+<br clear="both"><br>
 
-<img align="right" width="44%" src="./assets/weekday-activity.svg" alt="过去一年按星期汇总的贡献次数，下方可展开查看具体数字。">
+<img align="left" width="44%" src="./assets/sukuna.webp" alt="两面宿傩倚在天台上，身后是赤红的天空。">
 
 ### <img src="./assets/ui/pulse.svg" width="32" alt=""> &nbsp;GitHub 足迹
 
@@ -22,10 +22,15 @@
 过去一年，累计 **60 次贡献**，活跃 **14 天**。
 
 - 最长连续活跃　**3 天**
+
 - 单日最高　**20 次**（2026-12-28）
 
 <details>
 <summary>展开每日分布　<sub>截至 2026-12-28</sub></summary>
+
+<br clear="both">
+
+<img align="right" width="44%" src="./assets/weekday-activity.svg" alt="过去一年按星期汇总的贡献次数">
 
 - 周一　**25** 次
 - 周二　**5** 次
@@ -35,10 +40,12 @@
 - 周六　**1** 次
 - 周日　**8** 次
 
+<br clear="both">
+
 </details>
 <!-- calendar:end -->
 
-<br clear="both">
+<br clear="both"><br>
 
 <p align="center">
   <a href="https://github.com/JoyXiyangyang?tab=achievements"><b>成就徽章</b></a>
