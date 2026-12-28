@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-labelledby="title">
+  <title id="title">JoyXiyangyang · 無下限 — Limitless</title>
+  <style>
+    .trace { animation: orbit 5.6s linear infinite }
+    .wake { animation: orbit 5.6s linear infinite reverse }
+    .tide { animation: drift 7s ease-in-out infinite alternate }
+    .foam { animation: drift 9s ease-in-out infinite alternate-reverse }
+    .stars { animation: pulse 3.8s ease-in-out infinite alternate }
+    .s1 { animation-delay: -2.6s }
+    .s2 { animation-delay: -4.7s }
+    @keyframes orbit { to { stroke-dashoffset: -1000 } }
+    @keyframes drift { from { transform: translate(-84px, 0) } to { transform: translate(48px, 10px) } }
+    @keyframes pulse { from { opacity: .28 } to { opacity: .94 } }
+    @media (prefers-reduced-motion: reduce) {
+      .trace, .wake, .tide, .foam, .stars { animation: none }
+    }
+  </style>
+  <defs>
+    <linearGradient id="night" x2=".97" y2=".42">
+      <stop stop-color="#020810"/><stop offset=".54" stop-color="#051329"/><stop offset="1" stop-color="#010918"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#1debff" stop-opacity=".63"/><stop offset=".27" stop-color="#048bff" stop-opacity=".41"/>
+      <stop offset=".65" stop-color="#0061fb" stop-opacity=".15"/><stop offset="1" stop-color="#0256bb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stream" x2="1" y2="0">
+      <stop stop-color="#28dbff"/><stop offset=".22" stop-color="#1485ef"/><stop offset=".42" stop-color="#054fa3"/>
+      <stop offset=".7" stop-color="#7cffff"/><stop offset=".9" stop-color="#1c99fd"/><stop offset="1" stop-color="#b5ffff"/>
+    </linearGradient>
+    <linearGradient id="ice" x2="1" y2=".2">
+      <stop stop-color="#1c9eff"/><stop offset=".23" stop-color="#c5faff"/><stop offset=".54" stop-color="#12c5ff"/>
+      <stop offset=".8" stop-color="#e6ffff"/><stop offset="1" stop-color="#18a5ff"/>
+    </linearGradient>
+    <filter id="blur" x="-60%" y="-110%" width="220%" height="320%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <path id="orbit" pathLength="1000" d="M0 0C72 -73 99 -76 130 -66C195 -44 191 46 132 65C94 78 65 67 0 0C-72 -73 -99 -76 -130 -66C-195 -44 -191 46 -132 65C-94 78 -65 67 0 0Z"/>
+    <path id="wave" d="M-100 177C147 279 283 153 550 213S908 287 1098 193Q1213 135 1375 155"/>
+    <path id="spark" d="M0 -17Q1 -1 13 0Q1 1 0 17Q-1 1 -13 0Q-1 -1 0 -17" fill="#edffff"/>
+  </defs>
+
+  <rect width="1200" height="248" fill="url(#night)"/>
+  <ellipse cx="937" cy="112" rx="401" ry="198" fill="url(#aura)"/>
+  <ellipse cx="126" cy="249" rx="385" ry="72" fill="url(#aura)" opacity=".58"/>
+  <g stroke-linecap="round" opacity=".84">
+    <path class="stars s0" stroke="#a0cfff" stroke-width="1.6" d="M1093 16h.1M1187 123h.1M788 139h.1M1083 40h.1M516 187h.1M837 182h.1M869 154h.1M701 53h.1M1150 176h.1M873 64h.1M1000 181h.1M817 25h.1M883 73h.1M857 182h.1M416 3h.1M854 109h.1M186 201h.1M707 94h.1M807 84h.1M22 137h.1M864 171h.1M179 187h.1M1004 21h.1M99 193h.1M861 29h.1M946 150h.1M938 22h.1M877 189h.1M966 190h.1M32 119h.1M48 125h.1M328 195h.1M782 121h.1M1197 139h.1M266 40h.1M1114 95h.1M749 59h.1M280 14h.1M335 33h.1M978 99h.1M1082 2h.1M888 58h.1M732 194h.1M835 91h.1M498 22h.1M960 191h.1M1194 211h.1M886 67h.1M716 78h.1M811 61h.1M20 88h.1"/>
+    <path class="stars s1" stroke="#5ddfff" stroke-width="2" d="M574 203h.1M715 24h.1M823 142h.1M23 102h.1M760 129h.1M874 163h.1M842 147h.1M645 195h.1M956 97h.1M95 9h.1M761 104h.1M1133 135h.1M1139 3h.1M937 64h.1M867 38h.1M128 17h.1M820 209h.1M1021 88h.1M22 171h.1M1049 23h.1M733 164h.1M1125 154h.1M1179 150h.1M652 39h.1"/>
+    <path class="stars s2" stroke="#fff" stroke-width="2.8" d="M574 9h.1M338 32h.1M1057 212h.1M1021 87h.1M567 35h.1M732 118h.1M432 26h.1M824 150h.1M34 139h.1M97 209h.1M79 185h.1M983 28h.1M822 204h.1M912 13h.1M571 205h.1"/>
+  </g>
+  <g fill="none" stroke="url(#stream)">
+    <g class="foam" opacity=".67">
+      <use xlink:href="#wave" transform="translate(3 -7)" stroke-width=".8"/>
+      <use xlink:href="#wave" transform="translate(-35 9)" stroke-width="1.5"/>
+      <use xlink:href="#wave" transform="translate(-64 20)"/>
+      <use xlink:href="#wave" transform="translate(56 10)" stroke-width=".6"/>
+    </g>
+    <g class="tide">
+      <use xlink:href="#wave" stroke-width="7" opacity=".79" filter="url(#blur)"/>
+      <use xlink:href="#wave" stroke-width="2"/>
+      <use xlink:href="#wave" transform="translate(12 3)" stroke-width=".9"/>
+      <use xlink:href="#wave" transform="translate(17 7)" opacity=".7"/>
+      <use xlink:href="#wave" transform="translate(32 15)" opacity=".7"/>
+      <use xlink:href="#wave" transform="translate(61 25)" opacity=".55"/>
+    </g>
+  </g>
+
+  <g transform="translate(926 116) rotate(-10)" stroke-linecap="round" fill="none">
+    <g stroke="#00beff" opacity=".48">
+      <use xlink:href="#orbit" stroke-width="16" filter="url(#blur)"/>
+      <use xlink:href="#orbit" transform="rotate(6) scale(.96 1.04)"/>
+      <use xlink:href="#orbit" transform="rotate(-6) scale(1.06 1.03)"/>
+      <use xlink:href="#orbit" transform="rotate(-3) scale(1.09 .87)"/>
+      <use xlink:href="#orbit" transform="rotate(4) scale(1.035 .89)"/>
+    </g>
+    <g stroke="url(#ice)">
+      <use xlink:href="#orbit" stroke-width="3.5"/>
+      <use xlink:href="#orbit" transform="rotate(-1) scale(.95 .9)" stroke-width=".85"/>
+      <use xlink:href="#orbit" transform="rotate(2) scale(1.01 .99)" stroke-width="1.5"/>
+      <use xlink:href="#orbit" transform="rotate(-3) scale(1.05 1.05)" stroke-width=".9"/>
+      <use xlink:href="#orbit" transform="rotate(7) scale(1.105 1.1)" stroke-dasharray="1 12"/>
+    </g>
+    <g class="trace">
+      <use xlink:href="#orbit" stroke="#30e8ff" stroke-width="17" stroke-dasharray="94 406" filter="url(#blur)"/>
+      <use xlink:href="#orbit" stroke="#bafaff" stroke-width="5" stroke-dasharray="86 414"/>
+      <use xlink:href="#orbit" stroke="#fff" stroke-width="9" stroke-dasharray="3 497"/>
+    </g>
+    <g class="wake" stroke="white" stroke-dasharray="26 474">
+      <use xlink:href="#orbit" transform="rotate(-6) scale(1.06 1.03)" stroke-width="2"/>
+      <use xlink:href="#orbit" transform="rotate(6) scale(.96 1.04)" stroke-width="1.5"/>
+    </g>
+  </g>
+  <g class="stars">
+    <use xlink:href="#spark" transform="translate(926 116) scale(1.75)"/>
+    <use xlink:href="#spark" transform="translate(1080 54)"/>
+    <use xlink:href="#spark" transform="translate(737 152) scale(.75)"/>
+    <use xlink:href="#spark" transform="translate(667 38) scale(.5)"/>
+    <use xlink:href="#spark" transform="translate(1167 107) scale(.53)"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="74" y="130" font-size="80" font-weight="900" letter-spacing="-4" textLength="598" lengthAdjust="spacingAndGlyphs" fill="#f6fcff" transform="skewX(-8)" stroke="#f6fcff" stroke-width="1.2">JoyXiyangyang</text>
+    <path stroke="#00d2ff" stroke-width="3.5" d="M63 170h51"/>
+    <text x="133" y="178" fill="#a5edff" font-size="24" font-weight="700" letter-spacing="7">LIMITLESS</text>
+    <text x="374" y="178" fill="#91e6ff" font-size="24" font-weight="600" font-family="Yu Gothic, Microsoft YaHei, sans-serif" letter-spacing="10">無下限</text>
+  </g>
+</svg>
