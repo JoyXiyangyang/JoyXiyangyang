@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 400" width="600" height="400" role="img" aria-labelledby="title">
+  <title id="title">Hi, I’m XYY! Wuhan, China · Jianghan University · 来根冰棍吗？汽水味的。</title>
+  <defs>
+    <pattern id="tone" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <circle cx="5.5" cy="5.5" r="2.3" fill="#00adf6"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1" y1="0.3" y2="0.55">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="shade">
+      <path fill="url(#fade)" d="M344 0H600V400H270Z"/>
+    </mask>
+    <path id="glint" d="M0 -29Q2 -3 20 0Q2 2 0 29Q-2 3 -20 0Q-2 -3 0 -29Z"/>
+    <g id="monogram">
+      <path d="M0 0H32L44 27 57 0H87L61 51 88 104H56L43 75 30 104H-2L26 51Z"/>
+      <path id="y" d="M80 0H112L125 36 139 0H169L140 64V104H110V64Z"/>
+      <use xlink:href="#y" x="87"/>
+      <path d="M266 0H297L293 69H269ZM266 77H296V104H266Z"/>
+    </g>
+  </defs>
+  <path fill="#fff" d="M0 0H600V400H0Z"/>
+  <path fill="url(#tone)" mask="url(#shade)" d="M0 0H600V400H0Z"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#080a0d">
+    <path d="M0 0H238L208 54H0Z"/>
+    <path fill="#00bafb" d="M247 0H266L236 54H217ZM274 0H281L251 54H244Z"/>
+    <text x="37" y="37" fill="white" font-size="26" font-weight="900" letter-spacing="2.5" transform="skewX(-12)">ABOUT ME</text>
+    <g transform="translate(49 92) skewX(-13)">
+      <text x="0" y="101" font-size="63" font-weight="900" letter-spacing="-3" textLength="190" lengthAdjust="spacingAndGlyphs" stroke="#080a0d" stroke-width="1.5">Hi, I’m</text>
+      <use xlink:href="#monogram" x="222" y="7" fill="#03bdf9"/>
+      <use xlink:href="#monogram" x="215"/>
+    </g>
+    <use xlink:href="#glint" transform="translate(516 53) rotate(14)"/>
+    <use xlink:href="#glint" transform="translate(553 32) rotate(14) scale(.52)" fill="#02b4fa"/>
+    <g stroke="#080a0d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path d="M56 261S42 247 42 238a14 14 0 1 1 28 0C70 247 56 261 56 261Z"/>
+      <circle cx="56" cy="238" r="3.6" fill="#00bafa" stroke="#00bafa"/>
+      <path d="M43 293V304Q56 314 69 304V293M35 289 56 279 77 289 56 299Z" fill="#fff"/>
+      <path d="M77 289v14"/>
+    </g>
+    <g font-size="35" font-weight="700" letter-spacing="-.7">
+      <text x="94" y="255">Wuhan, China</text>
+      <text x="94" y="307">Jianghan University</text>
+    </g>
+    <path d="M120 331L492 324 480 340 566 311 474 365 461 386H94Z"/>
+    <path d="M113 327L486 320 476 338 555 315 469 359 457 380H87Z" fill="white" stroke="#080a0d" stroke-width="4"/>
+    <text x="130" y="365" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="800" transform="rotate(-1 130 365)">来根冰棍吗？汽水味的。</text>
+    <path d="M3 3H597V397H3Z" fill="none" stroke="#080a0d" stroke-width="6"/>
+  </g>
+</svg>
