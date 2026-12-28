@@ -1,26 +1,28 @@
 <img src="./assets/limitless.svg" width="100%" alt="JoyXiyangyang · 無下限 — Limitless">
 
-<img align="right" width="44%" src="./assets/summer.webp" alt="夏日的天台上，五条悟戴着圆墨镜，手里拿着一根汽水冰棍。">
+<img align="right" width="44%" src="./assets/summer-sky.webp" alt="五条悟的夏日天台">
 
-### <img src="./assets/ui/glasses.svg" width="36" alt=""> &nbsp;你好，我是 XYY
+### <img src="./assets/ui/glasses.svg" width="32" alt=""> &nbsp;Hi, I’m XYY
 
 - 坐标 **武汉**，来自 **江汉大学**。
-- **2022 年 7 月** 加入 GitHub。
-- 最近在收集徽章，已经拿到了 [Pull Shark](https://github.com/JoyXiyangyang?achievement=pull-shark&tab=achievements)。
 
-> 要是能借一天「无下限」，我想先挡住武汉的热浪。
+- **2022 年 7 月** 加入 GitHub。
+
+- 最近在收集徽章，已解锁 [Pull Shark](https://github.com/JoyXiyangyang?achievement=pull-shark&tab=achievements)、[YOLO](https://github.com/JoyXiyangyang?achievement=yolo&tab=achievements) 和 [Quickdraw](https://github.com/JoyXiyangyang?achievement=quickdraw&tab=achievements)。
+
+> 武汉的夏天，借我一天「无下限」吧。
 
 <br clear="both">
 
 <img align="right" width="44%" src="./assets/weekday.svg" alt="过去一年按星期汇总的贡献次数，下方可展开查看具体数字。">
 
-### <img src="./assets/ui/pulse.svg" width="36" alt=""> &nbsp;GitHub 足迹
+### <img src="./assets/ui/pulse.svg" width="32" alt=""> &nbsp;GitHub 足迹
 
 <!-- calendar:start -->
 过去一年，累计 **58 次贡献**，活跃 **14 天**。
 
 - 最长连续活跃　**3 天**
-- 单日最高纪录　**18 次**（2026 年 12 月 28 日）
+- 单日最高　**18 次**（2026-12-28）
 
 <details>
 <summary>展开每日分布　<sub>截至 2026-12-28</sub></summary>

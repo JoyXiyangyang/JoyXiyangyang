@@ -7,7 +7,7 @@ test('weekday totals, longest streak, latest tied maximum across New Year', () =
   assert.deepEqual(sample, {
     total: 10, active: 3, peak: 4, record: '2024-01-03', asOf: '2024-01-03', longest: 2, counts: [4, 0, 4, 0, 0, 0, 2]
   })
-  assert.match(summaryText(sample), /2024 年 1 月 3 日/)
+  assert.match(summaryText(sample), /单日最高.*2024-01-03/)
   assert.match(chart(sample), /周一 4 次/)
   assert.throws(() => summarize([['2024-01-01', 1], ['2024-01-03', 1]]), /Gap/)
 })

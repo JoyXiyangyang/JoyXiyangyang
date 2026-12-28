@@ -45,12 +45,11 @@ export function summarize(days) {
 }
 
 export function summaryText({ total, counts, active, longest, peak, record, asOf }) {
-  const [year, month, day] = record.split('-').map(Number)
   return [
     `过去一年，累计 **${total} 次贡献**，活跃 **${active} 天**。`,
     '',
     `- 最长连续活跃　**${longest} 天**`,
-    peak ? `- 单日最高纪录　**${peak} 次**（${year} 年 ${month} 月 ${day} 日）` : '',
+    peak ? `- 单日最高　**${peak} 次**（${record}）` : '',
     '',
     '<details>',
     `<summary>展开每日分布　<sub>截至 ${asOf}</sub></summary>`,
