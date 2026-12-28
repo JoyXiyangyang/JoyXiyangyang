@@ -4,55 +4,30 @@
 
 ### <img src="./assets/ui/glasses.svg" width="32" alt=""> &nbsp;Hi, I’m XYY
 
-- 坐标 **武汉**，来自 **江汉大学**。
+- 个人兴趣爱好开发者。
 
 - **2022 年 7 月** 加入 GitHub。
 
-- 最近在收集徽章，已解锁 [Pull Shark](https://github.com/JoyXiyangyang?achievement=pull-shark&tab=achievements)、[YOLO](https://github.com/JoyXiyangyang?achievement=yolo&tab=achievements) 和 [Quickdraw](https://github.com/JoyXiyangyang?achievement=quickdraw&tab=achievements)。
-
-> 武汉的夏天，借我一天「无下限」吧。
+- 2.5条悟会赢的。真的假的
 
 <br clear="both"><br>
 
 <img align="left" width="44%" src="./assets/sukuna.webp" alt="两面宿傩倚在天台上，身后是赤红的天空。">
 
-### <img src="./assets/ui/pulse.svg" width="32" alt=""> &nbsp;GitHub 足迹
+<h3 align="center"><img src="./assets/ui/shrine.svg" width="28" alt=""> &nbsp;宿傩的回复</h3>
 
-<!-- calendar:start -->
-过去一年，累计 **60 次贡献**，活跃 **14 天**。
+<p align="center"><strong>宿傩</strong>　另外 2.5 条呢？</p>
 
-- 最长连续活跃　**3 天**
+<p align="center"><strong>XYY</strong>　还在另一个分支。</p>
 
-- 单日最高　**20 次**（2026-12-28）
-
-<details>
-<summary>展开每日分布　<sub>截至 2026-12-28</sub></summary>
-
-<br clear="both">
-
-<img align="right" width="44%" src="./assets/weekday-activity.svg" alt="过去一年按星期汇总的贡献次数">
-
-- 周一　**25** 次
-- 周二　**5** 次
-- 周三　**9** 次
-- 周四　**7** 次
-- 周五　**5** 次
-- 周六　**1** 次
-- 周日　**8** 次
-
-<br clear="both">
-
-</details>
-<!-- calendar:end -->
+<p align="center"><strong>宿傩</strong>　合并吧，我等他。</p>
 
 <br clear="both"><br>
 
 <p align="center">
-  <a href="https://github.com/JoyXiyangyang?tab=achievements"><b>成就徽章</b></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/JoyXiyangyang?tab=stars"><b>星标收藏</b></a>
-  &nbsp; · &nbsp;
-  <a href="./assets/six-eyes.webp"><b>六眼原画</b></a>
+  <a href="https://github.com/JoyXiyangyang?tab=achievements"><img width="31%" src="./assets/ui/achievements.svg" alt="成就徽章"></a>
+  <a href="https://github.com/JoyXiyangyang?tab=stars"><img width="31%" src="./assets/ui/stars.svg" alt="星标收藏"></a>
+  <a href="https://isaca.cc/"><img width="31%" src="./assets/ui/blog.svg" alt="我的博客"></a>
 </p>
 
 <img src="./assets/infinity.webp" width="100%" alt="领域展开 · 无量空处">
