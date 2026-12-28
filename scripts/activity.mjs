@@ -41,10 +41,10 @@ export function summarize(days) {
     longest = Math.max(longest, streak)
     if (count >= peak) { peak = count; record = date }
   }
-  return { total, counts, active, longest, peak, record }
+  return { total, counts, active, longest, peak, record, asOf: days.at(-1)[0] }
 }
 
-export function summaryText({ total, counts, active, longest, peak, record }) {
+export function summaryText({ total, counts, active, longest, peak, record, asOf }) {
   const [year, month, day] = record.split('-').map(Number)
   return [
     `过去一年，累计 **${total} 次贡献**，活跃 **${active} 天**。`,
@@ -53,7 +53,7 @@ export function summaryText({ total, counts, active, longest, peak, record }) {
     peak ? `- 单日最高纪录　**${peak} 次**（${year} 年 ${month} 月 ${day} 日）` : '',
     '',
     '<details>',
-    '<summary>查看一周七天的贡献分布</summary>',
+    `<summary>展开每日分布　<sub>截至 ${asOf}</sub></summary>`,
     '',
     ...labels.map((name, i) => `- ${name}　**${counts[i]}** 次`),
     '',
