@@ -38,4 +38,8 @@
   <a href="https://isaca.cc/"><img width="82" src="./assets/ui/journal.svg" alt="我的博客"></a>
 </p>
 
-<img src="./assets/infinity.webp" width="100%" alt="领域展开 · 无量空处">
+<img src="./assets/black-flash.webp" width="100%" alt="五格漫画 · 虎杖挥出黑闪，五条悟、伏黑惠、钉崎野蔷薇和两面宿傩分列两侧">
+
+<p align="center"><strong>虎杖</strong>　「这下，合并冲突解决了吧？」</p>
+
+<img src="./assets/unlimited-void.svg" width="100%" alt="领域展开 · 无量空处。光流环绕，星屑飘散，水波从脚下荡开。">
