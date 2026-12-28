@@ -67,10 +67,10 @@ export function chart({ counts }) {
     return `    <g transform="translate(${x} 0)">
       <rect x="-19" y="${top}" width="38" height="${h}" rx="${Math.min(8,h/2)}" fill="url(#${n === max ? 'ice' : 'sea'})"/>
       <text class="value" y="${top - 12}" fill="${n === max ? '#62f1ff' : '#f2f9ff'}">${n}</text>
-      <text class="day" y="286" fill="#c1dcf5">${labels[i]}</text>
+      <text class="day" y="286" fill="#c1dcf5"><tspan class="prefix">周</tspan>${labels[i].slice(1)}</text>
     </g>`
   })
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 312" width="540" height="312" role="img" aria-labelledby="title">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -28 540 356" width="540" height="356" role="img" aria-labelledby="title">
   <title id="title">过去一年的贡献分布 · ${counts.map((c,i) => labels[i]+' '+c+' 次').join('，')}</title>
   <defs>
     <linearGradient id="sky" x2="1" y2=".6">
@@ -87,9 +87,9 @@ export function chart({ counts }) {
     .value { font: bold 25px Arial, sans-serif }
     .day { font: 500 21px 'Microsoft YaHei', 'PingFang SC', sans-serif }
     @media (max-width: 225px) {
-      .value { font-size: 37px }
-      .day { font-size: 30px }
-      .caption { display: none }
+      .value { font-size: 40px }
+      .day { font-size: 36px }
+      .caption, .prefix { display: none }
     }
   </style>
   <rect width="540" height="312" rx="18" fill="url(#sky)"/>
@@ -129,7 +129,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const region = /(<!-- calendar:start -->)[\s\S]*?(<!-- calendar:end -->)/
   if (!region.test(source)) throw Error('README markers missing')
   const updated = source.replace(region, `$1\n${summaryText(data)}\n$2`)
-  await writeFile(new URL('../assets/weekday.svg', import.meta.url), chart(data))
+  await writeFile(new URL('../assets/weekday-activity.svg', import.meta.url), chart(data))
   if (updated !== source) await writeFile(file, updated)
   console.log(data)
 }

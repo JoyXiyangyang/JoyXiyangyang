@@ -14,20 +14,20 @@
 
 <br clear="both">
 
-<img align="right" width="44%" src="./assets/weekday.svg" alt="过去一年按星期汇总的贡献次数，下方可展开查看具体数字。">
+<img align="right" width="44%" src="./assets/weekday-activity.svg" alt="过去一年按星期汇总的贡献次数，下方可展开查看具体数字。">
 
 ### <img src="./assets/ui/pulse.svg" width="32" alt=""> &nbsp;GitHub 足迹
 
 <!-- calendar:start -->
-过去一年，累计 **58 次贡献**，活跃 **14 天**。
+过去一年，累计 **60 次贡献**，活跃 **14 天**。
 
 - 最长连续活跃　**3 天**
-- 单日最高　**18 次**（2026-12-28）
+- 单日最高　**20 次**（2026-12-28）
 
 <details>
 <summary>展开每日分布　<sub>截至 2026-12-28</sub></summary>
 
-- 周一　**23** 次
+- 周一　**25** 次
 - 周二　**5** 次
 - 周三　**9** 次
 - 周四　**7** 次
