@@ -14,7 +14,7 @@
 
 <kbd>领域展开</kbd> &nbsp; **无量空处** &nbsp; <sub>UNLIMITED VOID</sub>
 
-<br clear="both">
+<br clear="both"><br>
 
 <img align="left" width="44%" src="./assets/sukuna.webp" alt="两面宿傩倚在天台上，身后是赤红的天空。">
 
