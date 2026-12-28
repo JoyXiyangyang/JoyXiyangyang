@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 104" width="600" height="104" role="img" aria-labelledby="title">
+  <title id="title">Starred · 星标收藏</title>
+  <style>
+    .compact { display: none }
+    @media (max-width: 260px) {
+      .compact { display: inline }
+      .wide { display: none }
+    }
+  </style>
+  <path fill="#00bcfa" d="M0 0H600V104H0Z"/>
+  <path fill="#06080b" d="M0 0H124L81 104H0ZM136 0H143L100 104H93ZM585 0H600V104H542Z"/>
+  <path transform="translate(0 10)" fill="none" stroke="#00bcfa" stroke-width="4.5" stroke-linejoin="round" d="M55 17 63 33 81 36 68 49 71 66 55 58 39 66 42 49 29 36 47 33Z"/>
+  <text class="compact" x="156" y="73" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="56" font-weight="900" letter-spacing="9" fill="#06080b" transform="skewX(-10)">星标收藏</text>
+  <text class="wide" x="147" y="66" textLength="199" lengthAdjust="spacingAndGlyphs" fill="#06080b" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="900" transform="skewX(-12)" letter-spacing="1">STARRED</text>
+  <path fill="none" stroke="#06080b" stroke-width="5" d="M506 64L531 39M507 39H531V63"/>
+</svg>
