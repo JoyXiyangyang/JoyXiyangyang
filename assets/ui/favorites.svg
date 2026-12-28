@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="52" viewBox="0 0 172 52" role="img" aria-labelledby="name">
+  <title id="name">星标收藏</title>
+  <rect x="1" y="1" width="170" height="50" rx="12" fill="#08192d" stroke="#b2eaff" stroke-opacity=".35" stroke-width="2"/>
+  <g transform="translate(6.8 2.5) scale(.56)" fill="none" stroke="#b2eaff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="m45 18 7.6 15.2L70 36 57.5 48l3 17L45 57l-15.5 8 3-17L20 36l17.4-2.8Z"/>
+    <path d="m63 16 4 4m4-9 1 1m-3 11h5" stroke-width="3"/>
+  </g>
+  <text x="104" y="35" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" letter-spacing="1.5" fill="#f6fbff">星标收藏</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="52" viewBox="0 0 172 52" role="img" aria-labelledby="name">
+  <title id="name">成就徽章</title>
+  <rect x="1" y="1" width="170" height="50" rx="12" fill="#08192d" stroke="#30d5ff" stroke-opacity=".35" stroke-width="2"/>
+  <g transform="translate(6.8 2.5) scale(.56)" fill="none" stroke="#30d5ff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M29 20h34c0 17-4 29-17 29S29 37 29 20ZM29 26h-9c0 9 5 15 14 16m29-16h9c0 9-5 15-14 16M46 49v13M33 65h26" />
+    <path fill="#30d5ff" stroke="none" d="m46 25 2.5 5 5.5.8-4 4 .9 5.3-4.9-2.6-4.9 2.6.9-5.3-4-4 5.5-.8Z"/>
+  </g>
+  <text x="104" y="35" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" letter-spacing="1.5" fill="#f6fbff">成就徽章</text>
+</svg>
