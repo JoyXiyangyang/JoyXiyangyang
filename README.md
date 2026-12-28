@@ -1,36 +1,18 @@
-<img src="./assets/limitless.svg" width="100%" alt="JoyXiyangyang · 無下限 — Limitless">
+<img width="100%" src="./assets/duel-header.svg" alt="JoyXiyangyang · 無下限 — 五条悟与两面宿傩">
 
-<img align="right" width="44%" src="./assets/summer-sky.webp" alt="五条悟的夏日天台">
+<a href="https://isaca.cc/" title="访问博客 · 艾萨克的石村一号">
+  <picture>
+    <source media="(max-width: 920px)" srcset="./assets/gojo-compact.svg">
+    <img width="100%" src="./assets/gojo-profile.svg" alt="Hi, I’m XYY。个人兴趣爱好开发者。2022 年 7 月加入 GitHub。欢迎来艾萨克的石村一号串门。2.5条悟会赢的。真的假的。领域展开 · 无量空处">
+  </picture>
+</a>
 
-### <img src="./assets/ui/glasses.svg" width="26" alt=""> Hi, I’m XYY
-
-<img src="./assets/ui/blue-mark.svg" width="13" alt=""> &nbsp;个人兴趣爱好<kbd>开发者</kbd>。
-
-<img src="./assets/ui/blue-mark.svg" width="13" alt=""> &nbsp;**2022 年 7 月** 加入 GitHub。
-
-<img src="./assets/ui/blue-mark.svg" width="13" alt=""> &nbsp;欢迎来 [**艾萨克的石村一号**](https://isaca.cc/) 串门。
-
-<img src="./assets/ui/blue-mark.svg" width="13" alt=""> &nbsp;**2.5条悟**会赢的。真的假的
-
-<kbd>领域展开</kbd> &nbsp; **无量空处** &nbsp; <sub>UNLIMITED VOID</sub>
-
-<br clear="both"><br>
-
-<img align="left" width="44%" src="./assets/sukuna.webp" alt="两面宿傩倚在天台上，身后是赤红的天空。">
-
-<h3 align="right">宿傩的回复 <img src="./assets/ui/shrine.svg" width="24" alt=""></h3>
-
-<p align="right">五条呢？怎么只来了 <strong>2.5 条</strong>？　<strong>宿傩</strong>&nbsp;&nbsp;<img src="./assets/ui/red-mark.svg" width="13" alt=""></p>
-
-<p align="right">另一半在 <code>dev</code> 分支，马上合并。　<strong>XYY</strong>&nbsp;&nbsp;<img src="./assets/ui/red-mark.svg" width="13" alt=""></p>
-
-<p align="right">行，我等他。还要多久？　<strong>宿傩</strong>&nbsp;&nbsp;<img src="./assets/ui/red-mark.svg" width="13" alt=""></p>
-
-<p align="right">合并失败，双方都改了<strong>结局</strong>。　<strong>GitHub</strong>&nbsp;&nbsp;<img src="./assets/ui/red-mark.svg" width="13" alt=""></p>
-
-<p align="right"><sub>MALEVOLENT SHRINE</sub> &nbsp; <strong>伏魔御厨子</strong> &nbsp; <kbd>领域展开</kbd></p>
-
-<br clear="both">
+<a href="./PROFILE.md" title="阅读或复制个人介绍和宿傩的回复">
+  <picture>
+    <source media="(max-width: 920px)" srcset="./assets/sukuna-compact.svg">
+    <img width="100%" src="./assets/sukuna-profile.svg" alt="宿傩的回复。宿傩问五条呢？怎么只来了 2.5 条？XYY 说另一半在 dev 分支，马上合并。宿傩说行，我等他。还要多久？GitHub 提示合并失败，双方都改了结局。领域展开 · 伏魔御厨子">
+  </picture>
+</a>
 
 <p align="center">
   <a href="https://github.com/JoyXiyangyang?tab=achievements"><img width="82" src="./assets/ui/medals.svg" alt="成就徽章"></a>
